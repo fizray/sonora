@@ -1,0 +1,32 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "useDefineForClassFields": true,
+    "module": "ESNext",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "preserve",
+    "jsxImportSource": "solid-js",
+    "strict": true,
+    "noFallthroughCasesInSwitch": true,
+    "types": [],
+    "baseUrl": ".",
+    "paths": {
+      "@/utils/wait-for-element": ["renderer/runtime/wait-for-element.ts"],
+      "@/utils": ["renderer/compat/utils-shim.ts"],
+      "@/i18n": ["renderer/runtime/i18n.ts"],
+      "@/providers/song-info-front": ["renderer/runtime/song-info.ts"],
+      "@/providers/song-info": ["renderer/runtime/song-info.ts"],
+      "@/solit": ["renderer/compat/solit.tsx"],
+      "@/types/*": ["renderer/compat/types/*"],
+      "@/plugins/synced-lyrics/types": ["renderer/plugins/synced-lyrics/types.ts"]
+    }
+  },
+  "include": ["renderer"],
+  "exclude": ["renderer/plugins/synced-lyrics", "renderer/compat"]
+}

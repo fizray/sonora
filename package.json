@@ -1,0 +1,30 @@
+{
+  "name": "sonora",
+  "version": "0.1.0",
+  "description": "Fast, lightweight desktop music player powered by Tauri and WebView2",
+  "type": "module",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "serve": "vite preview",
+    "renderer:build": "vite build --config vite.renderer.config.ts",
+    "renderer:typecheck": "tsc --noEmit -p tsconfig.renderer.json",
+    "tauri": "tauri"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@tauri-apps/api": "^2",
+    "@tauri-apps/plugin-opener": "^2",
+    "color": "^5.0.3",
+    "fast-average-color": "^9.5.2",
+    "solid-js": "^1.9.3"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2",
+    "@types/color": "^4.2.1",
+    "typescript": "~5.6.2",
+    "vite": "^6.0.3",
+    "vite-plugin-solid": "^2.11.0"
+  }
+}

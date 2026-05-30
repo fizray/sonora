@@ -1,0 +1,13 @@
+"$schema" = "schemas/schema.json"
+
+[[permission]]
+identifier = "allow-bridge-commands"
+description = "Allow the app-defined bridge commands callable from the YT Music page."
+commands.allow = [
+    "get_config",
+    "set_config",
+    "set_plugin_config",
+    "ipc_send",
+    "ipc_invoke",
+    "scrobbler_lastfm_connect",
+]
